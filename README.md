@@ -1,4 +1,12 @@
+
+# 下载链接
+
+>百度网盘：https://pan.baidu.com/s/13M9D5111Wg5Wo7JKyLQgHQ?pwd=6666
+
+>夸克网盘: https://pan.quark.cn/s/28bdc91e3cbf?pwd=YerY
+
 <div align="center">
+
 
 # WorkBuddy Relay
 
@@ -22,6 +30,11 @@
 > 核心动机很朴素：**订阅额度用不完是浪费，分给身边人用才是价值。**
 
 ---
+## 运行效果
+<img width="800" alt="3" src="https://github.com/user-attachments/assets/a5a54f64-b577-4d4b-9191-bd0836d71af3" />
+
+
+
 
 ## 项目目的
 
