@@ -1,0 +1,16 @@
+# 敏感文件：登录凭证，绝不能提交
+token.json
+logs/
+*.log
+
+# 编译产物
+源码/*.obj
+源码/*.res
+源码/*.pdb
+源码/*.ilk
+源码/*.exe
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
