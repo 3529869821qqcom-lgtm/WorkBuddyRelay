@@ -5,6 +5,7 @@
 
 >夸克网盘: https://pan.quark.cn/s/28bdc91e3cbf?pwd=YerY
 
+>兄弟项目:TRAE破甲+反代:https://github.com/3529869821qqcom-lgtm/Trae-Relay2
 <div align="center">
 
 
